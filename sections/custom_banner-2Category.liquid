@@ -1,0 +1,111 @@
+<style>
+  .custom_banner-2Category-wrapper img {
+    width: 100%;
+}
+  .img-txt-wrapper {
+    position: relative;
+}
+  .text-wrapper {
+    position: absolute;
+    top: 50%;
+    right: 15%;
+    transform: translate(50%, -50%);
+}
+  .text-wrapper {
+    text-align: right;
+}
+  .text-wrapper h2.title
+  {
+     color: black;
+    font-size: 5.5rem;
+    font-weight: 100;
+  }
+.text-wrapper a button {
+    padding: 15px;
+    font-weight: 600;
+    font-size: 1.6rem;
+    width: 60%;
+    background: black;
+    color: white;
+    border-radius: 5px;
+    border: 0;
+} 
+  .category-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2%;
+}
+  .product-category {
+    flex: 0 0 49%;
+    background: #F4F4F4;
+    border-radius: 20px;
+}
+  .product-category a {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-decoration: none;
+}
+  .product-category img {
+    width: 50%;
+}
+  .product-category h3 {
+    font-size: 3.5rem;
+    width: 50%;
+    text-align: center;
+    line-height: 50px;
+    padding-bottom: 50px;
+}
+   .product-category button {
+    color: white;
+    background: black;
+    font-size: 1.5rem;
+    padding: 15px;
+    width: 25%;
+    border-radius: 5px;
+    margin-bottom: 80px;
+}
+  
+</style>
+<section class="padding_top_bottom">
+<div class="page-width">
+  <div class="custom_banner-2Category-wrapper">
+    <div class="img-txt-wrapper">
+    <img srcset="https://cdn.shopify.com/s/files/1/0733/6584/8290/files/Frame_21_1.png?v=1746038767"alt="">
+      <div class="text-wrapper">
+        <h2 class="title">Massager</h2>
+        <a><button>Explore</button></a>
+      </div>
+    </div>
+    <div class="category-wrapper">
+      <div class="product-category">
+        <a href="">
+        <img srcset="https://cdn.shopify.com/s/files/1/0733/6584/8290/files/Small_house_aa_Sofa_bed_hakko_tension_beda_16_1.png?v=1746040439" alt="">
+        <h3>Electronic Massager</h3>
+        <button>Explore</button>
+        </a>
+      </div>
+       <div class="product-category">
+        <a href="">
+        <img srcset="https://cdn.shopify.com/s/files/1/0733/6584/8290/files/Small_house_aa_Sofa_bed_hakko_tension_beda_16_1.png?v=1746040439" alt="">
+        <h3>Manual Massager</h3>
+        <button>Explore</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+{% schema %}
+  {
+    "name": "Section name",
+    "settings": [],
+    "presets": [
+    {
+      "name": "custom_banner-2Category"
+    }
+  ]
+  }
+{% endschema %}

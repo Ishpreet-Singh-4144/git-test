@@ -1,0 +1,1 @@
+<script src="{{ 'custom_slider.js' | asset_url }}"></script>

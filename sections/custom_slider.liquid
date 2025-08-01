@@ -1,0 +1,95 @@
+<style>
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container_fluid {
+    width: 100%;
+    position: relative;
+}
+.desktop_banners {
+    width: 100%;
+    display: flex;
+    overflow: hidden;
+}
+.desktop_banners img {
+    width: 100%;
+}
+img.d_desktop_banner {
+    display: none;
+}
+.d_banner {
+    flex: 0 0 100%;
+}
+.slider_button {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+}
+.slider_button button {
+    width:10vw;
+    height:5vh;
+    font-size:15px;
+}
+
+  @media(min-width:786px)
+{
+.slider_button button {
+    width: 3vw;
+}
+img.d_desktop_banner {
+    display: block;
+}
+img.d_mobile_banner {
+    display: none;
+}
+}
+</style>
+<div class="container_fluid">
+        <div class="desktop_banners">
+          {% for block in section.blocks %}
+          <div class="d_banner">
+            <img class="d_desktop_banner" srcset="{{block.settings.d_img | img_url: 'master'}}" alt="" loading="eager">
+            <img class="d_mobile_banner" srcset="{{block.settings.m_img | img_url: 'master'}}" alt="" loading="eager">
+          </div>
+            {% endfor %}
+        </div>
+  <div class="slider_button">
+        <button class="previous" onclick="back()">&#60;</button>
+        <button class="next" onclick="next()">&#62;</button>
+  </div>    
+</div>
+{% schema %}
+  {
+    "name": "custom_slider",
+    "settings": [],
+"blocks": [
+{
+"type": "blogs",
+"name":"blog",
+"settings": [
+{
+"type": "image_picker",
+"id": "d_img",
+"label": "Desktop_banner"
+},
+{
+"type": "image_picker",
+"id": "m_img",
+"label": "mobile_banner"
+},
+{
+"type": "url",
+"id": "url",
+"label": "Link"
+}
+]
+}
+],
+"presets": [
+{
+"name": "custom_slider"
+}
+]
+  }
+{% endschema %}

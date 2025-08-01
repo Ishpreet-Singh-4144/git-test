@@ -1,0 +1,130 @@
+<style>
+.collection_list_box::-webkit-scrollbar {
+    display: none;
+}
+.padding_top_bottom {
+    padding-top: 44px;
+    padding-bottom: 36px;
+}
+.collection_list_box {
+    display: flex;
+    justify-content: start;
+    overflow-x: scroll;
+    gap:10px;
+}
+.collection_list_item {
+    flex: 0 0 23.5%;
+}
+.collection_list_item img
+  {
+    width:100%;
+  }
+a.list_item_url {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+}
+span.list_item_name {
+    font-size: 90%;
+    line-height: 29px;
+    text-align: left;
+    font-weight: 700;
+}
+  a.list_item_url img {
+    padding: 4px;
+    border-radius: 20px 20px 0 0;
+}
+  .collection_title {
+    flex: 0 0 60%;
+}
+  .collection_btn {
+    flex: 0 0 40%;
+}
+  a.list_item_url {
+    background: #F4F4F4;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+}
+  .collection_btn button {
+    color: white;
+    background: black;
+    width: 100%;
+    min-height: 40px;
+    border: 0px;
+    border-radius: 5px;
+}
+  .collection_wrapper {
+    min-height: 75px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+ @media(max-width:786px)
+  {
+      .collection_list_item {
+        flex: 0 0 70%;
+    }
+a.list_item_url {
+    font-size: 14px;
+  }
+span.list_item_name {
+    font-size: 13px;
+}
+  } 
+</style>
+<section class="padding_top_bottom">
+<div class="page-width">
+<div class="collection_list_box">
+{% for block in section.blocks %}
+  <div class="collection_list_item">
+    <a href="{{ block.settings.url }}" class="list_item_url">
+      <img srcset="{{block.settings.img | img_url: 'master'}}" alt="hlo"> 
+      <div class="collection_wrapper">
+        <div class="collection_title">
+           <span class="list_item_name">{{ block.settings.title }}</span>
+        </div>
+        <div class="collection_btn">
+          <button> Explore </button>
+        </div>
+      </div>
+     
+    </a>
+  </div>
+  {% endfor %}
+</div>
+</div>
+</section>
+{% schema %}
+  {
+    "name": "Custom_collection",
+    "settings": [],
+"blocks": 
+ [{
+  "type": "blogs",
+  "name": "Blog",
+  "settings": [{
+    "type": "image_picker",
+    "id": "img",
+    "label": "Image"
+    },
+    {
+    "type": "text",
+    "label": "Title",
+    "id":"title"
+    },
+{
+    "type": "url",
+    "label": "url",
+    "id":"url"
+    }
+]
+}],
+    "presets": [{
+  "name":"Custom_collection"
+}]
+  }
+{% endschema %}

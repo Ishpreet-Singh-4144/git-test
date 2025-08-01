@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_slider_xJApWL": {
+      "type": "custom_slider",
+      "blocks": {
+        "blogs_gyxYiP": {
+          "type": "blogs",
+          "settings": {
+            "d_img": "shopify://shop_images/frame-12-6811147f4f17f.webp",
+            "m_img": "shopify://shop_images/image_11_1.png",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "blogs_gyxYiP"
+      ],
+      "settings": {}
+    },
+    "custom_collections_BHdXci": {
+      "type": "custom_collections",
+      "blocks": {
+        "blogs_rMFnCf": {
+          "type": "blogs",
+          "settings": {
+            "img": "shopify://shop_images/image_37.png",
+            "title": "Massage Machines",
+            "url": "shopify://collections/all-masager"
+          }
+        },
+        "blogs_pxpmN7": {
+          "type": "blogs",
+          "settings": {
+            "img": "shopify://shop_images/image_37.png",
+            "title": "Health & Wellness",
+            "url": ""
+          }
+        },
+        "blogs_z7rWCz": {
+          "type": "blogs",
+          "settings": {
+            "img": "shopify://shop_images/image_37.png",
+            "title": "Meditation",
+            "url": ""
+          }
+        },
+        "blogs_ccWyCW": {
+          "type": "blogs",
+          "settings": {
+            "img": "shopify://shop_images/image_37.png",
+            "title": "Spa & Beauty",
+            "url": ""
+          }
+        },
+        "blogs_KE7jNx": {
+          "type": "blogs",
+          "settings": {
+            "img": "shopify://shop_images/image_37.png",
+            "title": "Eletronic Items",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "blogs_rMFnCf",
+        "blogs_pxpmN7",
+        "blogs_z7rWCz",
+        "blogs_ccWyCW",
+        "blogs_KE7jNx"
+      ],
+      "settings": {}
+    },
+    "custom_bg_img_and_collection_qU7f9A": {
+      "type": "custom_bg-img-and-collection",
+      "name": "custom_bg-img-and-collection",
+      "settings": {
+        "title": "Featured collection",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all-masager",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_banner_2_category_H8iUMa": {
+      "type": "custom_banner-2Category",
+      "name": "custom_banner-2Category",
+      "settings": {}
+    },
+    "custom_most_selling_products_w7TxLn": {
+      "type": "custom-most-selling-products",
+      "blocks": {
+        "collection_block_wCwGFq": {
+          "type": "collection_block",
+          "settings": {
+            "collection": "electric-massager",
+            "products_to_show": 4
+          }
+        },
+        "collection_block_hiky7g": {
+          "type": "collection_block",
+          "settings": {
+            "collection": "manual-massager",
+            "products_to_show": 4
+          }
+        },
+        "collection_block_aE8VRh": {
+          "type": "collection_block",
+          "settings": {
+            "collection": "all-masager",
+            "products_to_show": 5
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_wCwGFq",
+        "collection_block_hiky7g",
+        "collection_block_aE8VRh"
+      ],
+      "name": "custom-most-selling-products",
+      "settings": {
+        "title": "Most Sealing Product",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_banner_products_kkiAtC": {
+      "type": "custom_banner-products",
+      "name": "custom_banner-products",
+      "settings": {
+        "title": "Featured collection",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "electric-massager",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "custom_slider_xJApWL",
+    "custom_collections_BHdXci",
+    "custom_bg_img_and_collection_qU7f9A",
+    "custom_banner_2_category_H8iUMa",
+    "custom_most_selling_products_w7TxLn",
+    "custom_banner_products_kkiAtC"
+  ]
+}
